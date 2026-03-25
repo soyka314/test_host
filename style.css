@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&family=Chango&display=swap');
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    min-height: 100vh;
+    font-family: "Akaya Kanadaka", system-ui;
+    background-color: rgb(195, 223, 159);
+    color: rgb(51, 1, 1);
+    a{
+        color: rgb(231, 18, 3);
+    }
+}
+
+#create{
+    font-family: "Chango", sans-serif;
+    font-size: 50px;
+    color: rgb(116, 3, 3);
+}
+
+.range{
+    width: 200px;
+}
+
+.email-form{
+    width: 400px;
+}
+
+
+#info{
+    display: flex;
+    
+    justify-content: center;
+
+
+
+
+}
+
+
+    #gender, #account, #age{
+        min-width: 40%;
+        margin: 0 6%;
+    }
+
+
+.form-control, .form-check-input, .form-select{
+    background-color: rgb(219, 230, 182);
+    border-color: brown;
+}
+
